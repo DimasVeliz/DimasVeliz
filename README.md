@@ -1,15 +1,15 @@
 ## Hi there, Dimas here.
-### I’m a computer scientist based in Barcelona with 10+ years of experience, including work at SEGULA Technologies.
-### I’ve also created programming lessons in C and C# for [Alfa Coding][website] 👋
+### I’m a senior software engineer with 10+ years in the field.
+### I build backend services in Java and Spring Boot, and I use Python for automation and machine learning. 👋
 
 [![Twitter Follow](https://img.shields.io/twitter/follow/DreamOnShadows?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%2FDreamOnShadows&screen_name=DreamOnShadows)
 
-## I’m a programmer, teacher, musician, and good listener!
+## I’m a computer scientist, teacher, musician, and good listener!
 
-- 🌱 I’ve explored how to spot anomalies in the human genome using observable traits.
-- 👯 I’ve written [C exercises for beginners](https://github.com/DimasVeliz/CLessons) and volunteered as a Spanish teacher at Ukrainian Language School.
-- 🥅 What would a language inspired by C# and Python look like? [Modula](https://github.com/DimasVeliz/ModulaProgrammingLanguage) is my take on it.
-- ⚡ Want to get me talking? Ask me a question about philosophy or computer science.
+- 🌱 I helped lead a team modernizing banking software and built a Python tool to automate parts of the migration.
+- 👯 I’ve created [C and C# lessons][website], written [exercises for beginners](https://github.com/DimasVeliz/CLessons), and volunteered as a Spanish teacher.
+- 🥅 At Scoutea, I used computer vision to track football players and map where they spent time on the pitch.
+- ⚡ At FDNA, I trained and tested models that help identify rare syndromes from observable traits.
 
 ## Connect with me:
 
